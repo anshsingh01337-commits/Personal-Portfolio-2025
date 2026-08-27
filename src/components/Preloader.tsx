@@ -24,7 +24,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
     return () => timers.forEach(clearTimeout);
   }, [onComplete]);
 
-  const nameLetters = 'SUJAL SULE'.split('');
+  const nameLetters = 'ANSH SINGH'.split('');
 
   return (
     <AnimatePresence>
@@ -62,7 +62,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
             {/* Glass logo box */}
             <div className="w-20 h-20 sm:w-24 sm:h-24 liquid-glass-strong rounded-2xl flex items-center justify-center relative overflow-hidden">
               <span className="font-heading italic text-4xl sm:text-5xl text-white lowercase select-none transform -translate-y-0.5 relative z-10">
-                ss
+                as
               </span>
 
               {/* Diagonal glass shimmer — clipped by parent overflow-hidden */}
@@ -129,7 +129,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
             transition={{ duration: 0.5, ease: 'easeOut' }}
             className="mt-3 sm:mt-4 text-[10px] sm:text-xs tracking-[0.25em] font-body text-white/30 uppercase"
           >
-            Full-Stack Developer
+            CSE Student &amp; Developer
           </motion.span>
 
           {/* Loading bar */}

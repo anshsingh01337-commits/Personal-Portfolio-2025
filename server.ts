@@ -8,7 +8,7 @@ dotenv.config();
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 3001;
 
   app.use(express.json());
 
@@ -97,8 +97,8 @@ async function startServer() {
                   <table border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #0d0d0d; border: 1px solid #222222; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);">
                     <tr>
                       <td style="background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%); padding: 30px; border-bottom: 1px solid #222222; text-align: center;">
-                        <h1 style="margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; color: #ffffff;">Sujal Sule</h1>
-                        <p style="margin: 5px 0 0 0; font-size: 14px; color: #888888; text-transform: uppercase; letter-spacing: 2px;">Liquid Glass Portfolio</p>
+                        <h1 style="margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; color: #ffffff;">Ansh Singh</h1>
+                        <p style="margin: 5px 0 0 0; font-size: 14px; color: #888888; text-transform: uppercase; letter-spacing: 2px;">Portfolio Contact Notification</p>
                       </td>
                     </tr>
                     <tr>
@@ -127,8 +127,8 @@ async function startServer() {
                     </tr>
                     <tr>
                       <td style="background-color: #080808; padding: 20px 30px; border-top: 1px solid #1a1a1a; text-align: center; font-size: 12px; color: #555555;">
-                        <p style="margin: 0 0 5px 0;">This email was sent automatically from your portfolio site: sujalsule.in</p>
-                        <p style="margin: 0;">&copy; 2026 Sujal Sule. All rights reserved.</p>
+                        <p style="margin: 0 0 5px 0;">This email was sent automatically from your portfolio site</p>
+                        <p style="margin: 0;">&copy; 2026 Ansh Singh. All rights reserved.</p>
                       </td>
                     </tr>
                   </table>

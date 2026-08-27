@@ -8,7 +8,7 @@ const navLinks = [
   { name: 'About', target: 'about' },
   { name: 'Tech Stack', target: 'stack' },
   { name: 'Projects', target: 'archives' },
-  { name: 'Hackathons', target: 'hackathons' },
+  { name: 'Journey', target: 'journey' },
 ];
 
 const scrollToSection = (id: string) => {
@@ -23,7 +23,7 @@ export default function Navbar() {
     <>
       <nav className="fixed top-4 left-0 right-0 z-50 px-6 sm:px-8 lg:px-16 flex items-center justify-between pointer-events-none" data-no-cursor-grow>
         <div onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="w-12 h-12 liquid-glass flex items-center justify-center pointer-events-auto cursor-pointer group">
-          <span className="font-heading italic text-2xl lowercase transform -translate-y-0.5 group-hover:scale-110 transition-transform">ss</span>
+          <span className="font-heading italic text-2xl lowercase transform -translate-y-0.5 group-hover:scale-110 transition-transform">as</span>
         </div>
 
         {/* Desktop nav */}
@@ -77,7 +77,7 @@ export default function Navbar() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
               </span>
-              <span className="text-xs font-body text-green-400/80">Available for Hire</span>
+              <span className="text-xs font-body text-green-400/80">Open for Opportunities</span>
             </div>
           </div>
         </motion.div>

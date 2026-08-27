@@ -37,7 +37,7 @@ export default function App() {
   return (
     <main className="bg-black text-white selection:bg-white/20" role="main">
       {/* SEO: Screen-reader-only h1 for proper heading hierarchy */}
-      <h1 className="sr-only">Sujal Sule — MERN Stack Developer, Full-Stack Engineer & Hackathon Builder from India</h1>
+      <h1 className="sr-only">Ansh Singh — Computer Science &amp; Engineering Student &amp; Developer</h1>
 
       {/* Vercel Speed Insights */}
       <SpeedInsights />

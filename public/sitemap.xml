@@ -6,118 +6,110 @@
                             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <!-- Primary Landing Page -->
   <url>
-    <loc>https://sujalsule.in/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://sujalsule.in/android-chrome-512x512.png</image:loc>
-      <image:title>Sujal Sule — MERN Stack Developer Portfolio</image:title>
+      <image:loc>https://anshsingh.dev/android-chrome-512x512.png</image:loc>
+      <image:title>Ansh Singh — Developer Portfolio</image:title>
     </image:image>
   </url>
 
   <!-- Portfolio / Hero Section -->
   <url>
-    <loc>https://sujalsule.in/#portfolio</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#portfolio</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Expertise Section -->
   <url>
-    <loc>https://sujalsule.in/#expertise</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#expertise</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- About Section -->
   <url>
-    <loc>https://sujalsule.in/#about</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#about</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Tech Stack Section -->
   <url>
-    <loc>https://sujalsule.in/#stack</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#stack</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Featured Projects Section -->
   <url>
-    <loc>https://sujalsule.in/#archives</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#archives</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Hackathons Section -->
+  <!-- Journey Section -->
   <url>
-    <loc>https://sujalsule.in/#hackathons</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#journey</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Contact Section -->
   <url>
-    <loc>https://sujalsule.in/#contact</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/#contact</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- ===== Dedicated Project Pages ===== -->
 
-  <!-- SkillSwap Platform -->
+  <!-- LPU Events -->
   <url>
-    <loc>https://sujalsule.in/projects/skillswap</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/projects/lpu-events</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- SafePulse -->
+  <!-- CampusLink -->
   <url>
-    <loc>https://sujalsule.in/projects/safepulse</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/projects/campuslink</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- EchoBook -->
+  <!-- Citizen Portal SPA -->
   <url>
-    <loc>https://sujalsule.in/projects/echobook</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/projects/citizen-portal-spa</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- SafeFlow -->
+  <!-- AI Roadmap Explorer -->
   <url>
-    <loc>https://sujalsule.in/projects/safeflow</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/projects/ai-roadmap</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Origyn -->
+  <!-- DBMS & Logic Fundamentals -->
   <url>
-    <loc>https://sujalsule.in/projects/origyn</loc>
-    <lastmod>2026-05-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- AAROGYA AI -->
-  <url>
-    <loc>https://sujalsule.in/projects/aarogya-ai</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://anshsingh.dev/projects/dbms-logic</loc>
+    <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

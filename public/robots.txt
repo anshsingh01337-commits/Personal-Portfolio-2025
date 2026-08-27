@@ -1,69 +1,32 @@
-# https://www.robotstxt.org/robotstxt.html
+# robots.txt for anshsingh.dev
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# Block Google Video Bot from indexing decorative background videos
-User-agent: Googlebot-Video
-Disallow: /
-
-# Sitemap
-Sitemap: https://sujalsule.in/sitemap.xml
-
-# Crawl-delay (be polite)
-Crawl-delay: 1
-
-# Allow all major bots explicitly
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Slurp
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: LinkedInBot
-Allow: /
-
-# LLM & AI bots
+# AI Crawlers & Answer Engines
 User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: Claude-Web
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: cohere-ai
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
 Allow: /
 
 User-agent: CCBot
 Allow: /
 
-User-agent: Meta-ExternalAgent
+User-agent: Cohere-ai
 Allow: /
 
-User-agent: Bytespider
-Allow: /
-
-# LLMs.txt — machine-readable profile for AI answer engines
-# https://sujalsule.in/llms.txt
+# Sitemap
+Sitemap: https://anshsingh.dev/sitemap.xml

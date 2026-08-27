@@ -1,31 +1,37 @@
 import { motion } from 'motion/react';
-import { Image, Film, Lightbulb } from 'lucide-react';
+import { Globe, Code2, Database, Compass } from 'lucide-react';
 import FadingVideo from '../components/FadingVideo';
 
 const expertiseCards = [
   {
-    icon: Image,
-    tags: ['React.js', 'Next.js', 'Tailwind', 'Responsive UI'],
-    title: 'Frontend Systems',
-    desc: 'Building fast, responsive, and modern user interfaces focused on smooth user experience and clean design execution.',
+    icon: Globe,
+    tags: ['HTML', 'CSS', 'JavaScript', 'Responsive UI'],
+    title: 'Web Developer',
+    desc: 'Building clean, responsive web applications and interactive interfaces focused on performance and seamless usability.',
   },
   {
-    icon: Film,
-    tags: ['Node.js', 'Express', 'FastAPI', 'MongoDB', 'REST APIs'],
-    title: 'Backend Architecture',
-    desc: 'Designing scalable backend systems, API architectures, database structures, and efficient server-side workflows.',
+    icon: Code2,
+    tags: ['Python', 'C', 'Algorithms', 'Software Design'],
+    title: 'Software Developer',
+    desc: 'Writing structured, modular code and implementing core logic with strong fundamental computer science principles.',
   },
   {
-    icon: Lightbulb,
-    tags: ['AI Tools', 'Hackathons', 'Automation', 'Problem Solving'],
-    title: 'AI & Innovation',
-    desc: 'Exploring AI-powered products, rapid prototyping, and practical solutions through hackathons and experimental builds.',
+    icon: Database,
+    tags: ['DBMS', 'SQL', 'Data Modeling', 'Problem Solving'],
+    title: 'Problem Solver',
+    desc: 'Applying relational database concepts, algorithmic thinking, and analytical techniques to solve practical challenges.',
+  },
+  {
+    icon: Compass,
+    tags: ['Innovation', 'GitHub', 'Learning', 'VS Code'],
+    title: 'Technology Explorer',
+    desc: 'Continuously exploring emerging tools, modern software paradigms, and hands-on implementations through self-driven projects.',
   },
 ];
 
 export default function ExpertiseSection() {
   return (
-    <section id="expertise" aria-label="Development Expertise — Frontend, Backend & AI" className="relative min-h-screen w-full bg-black flex flex-col overflow-hidden">
+    <section id="expertise" aria-label="Role & Core Competencies" className="relative min-h-screen w-full bg-black flex flex-col justify-center overflow-hidden py-16 sm:py-24">
       <FadingVideo
         src={import.meta.env.VITE_EXPERTISE_VIDEO_URL}
         className="z-0"
@@ -35,21 +41,24 @@ export default function ExpertiseSection() {
         fadeBottom={22}
       />
 
-      <div className="relative z-10 px-6 sm:px-8 md:px-16 lg:px-20 pt-20 sm:pt-32 pb-12 sm:pb-20 flex flex-col min-h-screen container mx-auto">
+      <div className="relative z-10 px-6 sm:px-8 md:px-16 lg:px-20 py-8 flex flex-col justify-center container mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="mb-8 sm:mb-auto"
+          className="mb-8 sm:mb-12"
         >
-          <span className="text-sm font-body text-white/40 mb-4 sm:mb-6 block tracking-widest uppercase">// EXPERTISE</span>
-          <h2 className="font-heading italic text-white text-4xl sm:text-6xl md:text-7xl lg:text-[7rem] leading-[0.85] tracking-[-3px]">
-            Development  <br />&amp; Engineering
+          <span className="text-sm font-body text-white/40 mb-3 sm:mb-4 block tracking-widest uppercase">// CAPABILITIES &amp; FOCUS</span>
+          <h2 className="font-heading italic text-white text-4xl sm:text-6xl md:text-7xl lg:text-[6.5rem] leading-[0.9] tracking-[-3px]">
+            Core Focus <br />&amp; Exploration
           </h2>
+          <p className="mt-4 text-sm sm:text-base text-white/60 font-body font-light max-w-xl">
+            Practical development positioning driven by hands-on project creation, structured learning, and strong foundational engineering.
+          </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 mt-8 sm:mt-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-4">
           {expertiseCards.map((card, i) => {
             const Icon = card.icon;
             return (
@@ -59,26 +68,28 @@ export default function ExpertiseSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
                 viewport={{ once: true, margin: "-40px" }}
-                className="liquid-glass rounded-[1.25rem] p-5 sm:p-6 min-h-[160px] sm:min-h-[400px] flex flex-col group hover:bg-white/[0.03] transition-colors"
+                className="liquid-glass rounded-[1.25rem] p-5 sm:p-6 min-h-[280px] sm:min-h-[340px] flex flex-col justify-between group hover:bg-white/[0.03] transition-colors"
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="w-9 h-9 sm:w-11 sm:h-11 liquid-glass rounded-[0.75rem] flex items-center justify-center text-white flex-shrink-0">
-                    <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
+                <div>
+                  <div className="flex items-start justify-between gap-3 mb-4">
+                    <div className="w-10 h-10 liquid-glass rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                      <Icon className="w-5 h-5 text-white/90" />
+                    </div>
                   </div>
-                  <div className="flex flex-wrap justify-end gap-1 sm:gap-1.5 max-w-[70%]">
-                    {card.tags.map(tag => (
-                      <span key={tag} className="liquid-glass rounded-full px-2 sm:px-3 py-0.5 sm:py-1 text-[9px] sm:text-[10px] text-white/80 font-body whitespace-nowrap">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                <div className="hidden sm:block flex-1" />
-                <div className="mt-4 sm:mt-8">
-                  <h3 className="font-heading italic text-2xl sm:text-3xl md:text-4xl text-white tracking-[-1px] leading-none">{card.title}</h3>
-                  <p className="mt-2 sm:mt-4 text-xs sm:text-sm text-white/60 font-body font-light leading-relaxed max-w-[32ch]">
+                  <h3 className="font-heading italic text-2xl sm:text-3xl text-white tracking-[-0.5px] leading-tight mb-2">
+                    {card.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-white/60 font-body font-light leading-relaxed">
                     {card.desc}
                   </p>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5 pt-4 mt-auto border-t border-white/5">
+                  {card.tags.map(tag => (
+                    <span key={tag} className="liquid-glass rounded-full px-2.5 py-0.5 text-[10px] text-white/70 font-body">
+                      {tag}
+                    </span>
+                  ))}
                 </div>
               </motion.div>
             );
